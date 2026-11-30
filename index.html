@@ -133,7 +133,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(250,247,240,
 .ticker{background:var(--ox);padding:.62rem 0;overflow:hidden;white-space:nowrap}
 .ticker-inner{display:inline-block;animation:ticker 32s linear infinite}
 .ticker span{font-size:.74rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--white);padding:0 2.1rem;position:relative}
-.ticker span::after{content:'✦';padding-left:2.1rem;opacity:.45}
+.ticker span::after{content:'';display:inline-block;width:1px;height:.9em;margin-left:2.1rem;vertical-align:-.1em;background:currentColor;opacity:.4}
 @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ── QUICK FACTS (GEO — zwięzłe fakty czytelne dla ludzi i AI) ── */
@@ -179,7 +179,7 @@ section{padding:5.2rem 3.4rem}
 .scard p{font-size:.92rem;line-height:1.72;color:var(--stone)}
 .scard ul{margin-top:.9rem;list-style:none;display:flex;flex-direction:column;gap:.5rem}
 .scard ul li{font-size:.86rem;font-weight:500;color:var(--ink);padding-left:1.2rem;position:relative;line-height:1.55}
-.scard ul li::before{content:'✓';position:absolute;left:0;color:var(--ox);font-weight:700}
+.scard ul li::before{content:'';position:absolute;left:0;top:.75em;width:.55rem;height:1px;background:var(--ox)}
 
 /* ── ABOUT — na piasku, jasne, czytelne ── */
 .about-section{background:var(--sand);padding:0;border-top:1px solid var(--line)}
@@ -244,7 +244,7 @@ section{padding:5.2rem 3.4rem}
 .staging-list{margin:1.7rem 0 1.9rem;display:flex;flex-direction:column}
 .sli{padding:.72rem 0;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:1rem;font-size:.96rem;font-weight:500;color:var(--ink)}
 .sli:first-child{border-top:1px solid var(--line)}
-.sli::before{content:'→';color:var(--ox);font-weight:700;flex-shrink:0}
+.sli::before{content:'';align-self:center;width:.9rem;height:1px;background:var(--ox);flex-shrink:0}
 
 /* ── FAQ — jasne (czytelność) ── */
 .faq-section{background:var(--paper)}
@@ -377,6 +377,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.45)}
 .dzielnice-list a.wyroz:hover{background:#A8432C;border-color:#A8432C;color:#fff}
 @media(max-width:700px){.dzielnice-section{padding:2.2rem 1.2rem}}
 </style>
+<link rel="stylesheet" href="glass.css?v=2">
 
 <script type="application/ld+json">
 {
@@ -548,7 +549,7 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.45)}
   <a href="#" class="logo-nav">Ka<em>Zem</em> Mieszkania</a>
   <ul class="nav-links">
     <li><a href="#mieszkania" data-i18n="nav.apartments">Mieszkania</a></li>
-    <li><a href="oferty.html" target="_blank" data-i18n="nav.offers">Oferty najmu ↗</a></li>
+    <li><a href="oferty.html" target="_blank" data-i18n="nav.offers">Oferty najmu</a></li>
     <li><a href="#uslugi" data-i18n="nav.services">Usługi</a></li>
     <li><a href="#o-mnie" data-i18n="nav.about">O mnie</a></li>
     <li><a href="#homestaging" data-i18n="nav.homestaging">Homestaging</a></li>
@@ -560,13 +561,13 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.45)}
   </button>
 </nav>
 <div class="nav-mobile" id="mobileNav">
-  <button class="close-btn" id="closeNav" aria-label="Zamknij menu">✕</button>
+  <button class="close-btn" id="closeNav" aria-label="Zamknij menu"><span class="x" aria-hidden="true"></span></button>
   <a href="#mieszkania" onclick="closeMobileNav()" data-i18n="nav.apartments">Mieszkania</a>
-  <a href="oferty.html" target="_blank" style="color:var(--ox)" data-i18n="nav.offers">Oferty najmu ↗</a>
+  <a href="oferty.html" target="_blank" style="color:var(--ox)" data-i18n="nav.offers">Oferty najmu</a>
   <a href="#uslugi" onclick="closeMobileNav()" data-i18n="nav.services">Usługi</a>
   <a href="#o-mnie" onclick="closeMobileNav()" data-i18n="nav.about">O mnie</a>
   <a href="#homestaging" onclick="closeMobileNav()" data-i18n="nav.homestaging">Homestaging</a>
-  <a href="tel:+48723168200" style="color:var(--ox)">📞 723 168 200</a>
+  <a href="tel:+48723168200" style="color:var(--ox)">723 168 200</a>
   <a href="#kontakt" onclick="closeMobileNav()" data-i18n="nav.contact">Kontakt</a>
 </div>
 
@@ -576,12 +577,12 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.45)}
 <section class="hero">
   <div class="hero-left" id="heroLeft">
     <div>
-      <div class="hero-tag" data-i18n="hero.pill">★ Zarządzanie najmem · Warszawa</div>
+      <div class="hero-tag" data-i18n="hero.pill">Zarządzanie najmem · Warszawa</div>
       <h1 class="hero-h1"><span data-i18n="hero.h1.line1">Twoje mieszkanie</span><br><span data-i18n="hero.h1.line2">zarabia. Ja</span><br><em data-i18n="hero.h1.em">jestem na miejscu.</em></h1>
       <p class="hero-sub" data-i18n="hero.sub">Jestem Kasia — zajmuję się kompleksową obsługą mieszkań na wynajem w Warszawie. Podpisuję umowy, pilnuję ciągłości najmu, reaguję na usterki. Właściciel nie musi robić dosłownie nic.</p>
       <p class="hero-sig" data-i18n="hero.kasia">— Katarzyna Zemlik, KaZem Mieszkania</p>
       <div class="hero-btns">
-        <a href="#kontakt" class="btn-main"><span data-i18n="hero.cta1">Umów bezpłatną konsultację →</span></a>
+        <a href="#kontakt" class="btn-main"><span data-i18n="hero.cta1">Umów bezpłatną konsultację</span></a>
         <a href="#uslugi" class="btn-ghost"><span data-i18n="hero.cta2">Sprawdź co robię</span></a>
       </div>
       <div class="dzielnice">
@@ -607,11 +608,9 @@ footer p{font-size:.76rem;color:rgba(255,255,255,.45)}
     <div class="hero-img-big">
       <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1200&q=88" alt="jasne mieszkanie na wynajem Warszawa zarządzanie najmem" width="1200" height="800" fetchpriority="high">
       <div class="hero-img-overlay"></div>
-      <div class="hero-badge"><strong>№1</strong><small data-i18n="hero.badge">najem
-studencki</small></div>
     </div>
     <div class="hero-review-card" id="reviewCarousel">
-      <div class="stars" aria-hidden="true">★★★★★</div>
+      
       <blockquote id="rev-quote"></blockquote>
       <div class="rev-auth">
         <div class="av" id="rev-av" aria-hidden="true"></div>
@@ -658,7 +657,7 @@ studencki</small></div>
       <p data-i18n="mzk.cta.p">Wszystkie aktualne oferty — pokoje studenckie i mieszkania — znajdziesz na osobnej stronie. Tam możesz sprawdzić dostępność, ceny i umówić oglądanie.</p>
       <div class="mzk-cta-sub" data-i18n="mzk.cta.sub">Oferty aktualizowane na bieżąco · Odpowiedź w 24h</div>
     </div>
-    <a href="oferty.html" target="_blank" class="btn-main"><span data-i18n="mzk.cta.btn">Zobacz aktualne oferty →</span></a>
+    <a href="oferty.html" target="_blank" class="btn-main"><span data-i18n="mzk.cta.btn">Zobacz aktualne oferty</span></a>
   </div>
 </section>
 
@@ -676,7 +675,6 @@ studencki</small></div>
     <div class="scard featured reveal-up">
       <span class="scard-badge" data-i18n="svc.badge">Główna usługa</span>
       <div>
-        <div class="sicon">🏢</div>
         <h3 data-i18n="svc.1.title">Kompleksowe zarządzanie najmem</h3>
         <p data-i18n="svc.1.desc">Pełna opieka nad mieszkaniem — jeden telefon do mnie zastępuje dziesiątki rozmów z najemcami, hydraulikami i agencjami. Działam na podstawie pełnomocnictwa.</p>
       </div>
@@ -688,7 +686,6 @@ studencki</small></div>
       </ul>
     </div>
     <div class="scard reveal-up" style="transition-delay:.08s">
-      <div class="sicon">🎓</div>
       <h3 data-i18n="svc.2.title">Najem studencki i wynajem pokoi</h3>
       <p data-i18n="svc.2.desc">Specjalizuję się w wynajmie pokoi dla studentów. Znam rytm roku akademickiego i wiem kiedy szukać nowych lokatorów, żeby mieszkanie nigdy nie stało puste.</p>
       <ul>
@@ -698,7 +695,6 @@ studencki</small></div>
       </ul>
     </div>
     <div class="scard reveal-up" style="transition-delay:.16s">
-      <div class="sicon">🔧</div>
       <h3 data-i18n="svc.3.title">Obsługa techniczna i interwencje</h3>
       <p data-i18n="svc.3.desc">Usterki zdarzają się zawsze — ważne, żeby ktoś zareagował szybko. Koordynuję fachowców, kontroluję jakość napraw i rozliczam koszty.</p>
       <ul>
@@ -708,17 +704,14 @@ studencki</small></div>
       </ul>
     </div>
     <div class="scard reveal-up" style="transition-delay:.24s">
-      <div class="sicon">🎨</div>
       <h3 data-i18n="svc.4.title">Homestaging</h3>
       <p data-i18n="svc.4.desc">Dobrze przygotowane mieszkanie wynajmuje się szybciej i za wyższy czynsz. Oferuję pełną usługę home stagingu — aranżację, dekorację i profesjonalną sesję zdjęciową.</p>
     </div>
     <div class="scard reveal-up" style="transition-delay:.32s">
-      <div class="sicon">🔍</div>
       <h3 data-i18n="svc.5.title">Weryfikacja i dobór najemców</h3>
       <p data-i18n="svc.5.desc">Weryfikuję potencjalnych najemców zanim cokolwiek podpiszę. Sprawdzam dokumenty, referencje i historię najmu. Dobry najemca to spokój na lata.</p>
     </div>
     <div class="scard reveal-up" style="transition-delay:.4s">
-      <div class="sicon">🏠</div>
       <h3 data-i18n="svc.6.title">Wynajem pojedynczych mieszkań</h3>
       <p data-i18n="svc.6.desc">Pomagam wynająć mieszkanie jednej rodzinie lub osobie — z pełną obsługą formalną, profesjonalnym ogłoszeniem i selekcją najemców.</p>
     </div>
@@ -741,10 +734,10 @@ studencki</small></div>
       <p class="section-desc reveal" data-i18n="about.p1">Wiem, jak wiele stresu potrafi dać najem. Zna się na tym każdy właściciel, który choć raz o 22:00 odebrał telefon „bo przestała działać pralka". Dlatego robię to, co robię.</p>
       <p class="section-desc reveal" style="margin-top:1rem" data-i18n="about.p2">Zarządzam mieszkaniami w Warszawie — z prawdziwą troską, nie na autopilocie. Nie jestem anonimową agencją z infolinią. Masz mój numer, moją uwagę i moją odpowiedzialność.</p>
       <div class="about-values">
-        <div class="aval reveal-up"><div class="aval-dot">✓</div><p><strong data-i18n="about.v1.strong">Działam w Twoim imieniu</strong> <span data-i18n="about.v1.p">— mam pełnomocnictwo, podpisuję dokumenty, reprezentuję Cię wobec najemców. Ty możesz być gdziekolwiek.</span></p></div>
-        <div class="aval reveal-up" style="transition-delay:.08s"><div class="aval-dot">✓</div><p><strong data-i18n="about.v2.strong">Znana twarz w kamienicy</strong> <span data-i18n="about.v2.p">— najemcy wiedzą, kto się nimi zajmuje. Zaufanie buduje się latami i chroni Twoje mieszkanie.</span></p></div>
-        <div class="aval reveal-up" style="transition-delay:.16s"><div class="aval-dot">✓</div><p><strong data-i18n="about.v3.strong">Specjalistka od rynku studenckiego</strong> <span data-i18n="about.v3.p">— znam ten rynek od podszewki. Wiem kiedy szukać, kogo weryfikować i jak unikać problemów.</span></p></div>
-        <div class="aval reveal-up" style="transition-delay:.24s"><div class="aval-dot">✓</div><p><strong data-i18n="about.v4.strong">Przejrzyste zasady, bez ukrytych kosztów</strong> <span data-i18n="about.v4.p">— jasno ustalone wynagrodzenie i elastyczny zakres usług dopasowany do Twojego mieszkania, a nie gotowy szablon dla każdego.</span></p></div>
+        <div class="aval reveal-up"><p><strong data-i18n="about.v1.strong">Działam w Twoim imieniu</strong> <span data-i18n="about.v1.p">— mam pełnomocnictwo, podpisuję dokumenty, reprezentuję Cię wobec najemców. Ty możesz być gdziekolwiek.</span></p></div>
+        <div class="aval reveal-up" style="transition-delay:.08s"><p><strong data-i18n="about.v2.strong">Znana twarz w kamienicy</strong> <span data-i18n="about.v2.p">— najemcy wiedzą, kto się nimi zajmuje. Zaufanie buduje się latami i chroni Twoje mieszkanie.</span></p></div>
+        <div class="aval reveal-up" style="transition-delay:.16s"><p><strong data-i18n="about.v3.strong">Specjalistka od rynku studenckiego</strong> <span data-i18n="about.v3.p">— znam ten rynek od podszewki. Wiem kiedy szukać, kogo weryfikować i jak unikać problemów.</span></p></div>
+        <div class="aval reveal-up" style="transition-delay:.24s"><p><strong data-i18n="about.v4.strong">Przejrzyste zasady, bez ukrytych kosztów</strong> <span data-i18n="about.v4.p">— jasno ustalone wynagrodzenie i elastyczny zakres usług dopasowany do Twojego mieszkania, a nie gotowy szablon dla każdego.</span></p></div>
       </div>
     </div>
   </div>
@@ -758,11 +751,11 @@ studencki</small></div>
       <h2 class="section-title reveal" data-i18n="why.title">Co zyskujesz oddając mi klucze?</h2>
       <p class="section-desc reveal" data-i18n="why.desc">Spokojna głowa, regularny czynsz i pewność, że ktoś naprawdę patrzy na Twoje mieszkanie.</p>
       <div class="why-list">
-        <div class="wi reveal-up"><div class="wcheck">✓</div><p><strong data-i18n="why.1.strong">Zero przestojów.</strong> <span data-i18n="why.1.p">Pilnuję terminów umów i zaczynam szukać nowych najemców z wyprzedzeniem, zanim poprzedni wyjdzie.</span></p></div>
-        <div class="wi reveal-up" style="transition-delay:.08s"><div class="wcheck">✓</div><p><strong data-i18n="why.2.strong">Podpisuję wszystko w Twoim imieniu.</strong> <span data-i18n="why.2.p">Umowy, aneksy, protokoły — nie musisz przyjeżdżać do Warszawy.</span></p></div>
-        <div class="wi reveal-up" style="transition-delay:.16s"><div class="wcheck">✓</div><p><strong data-i18n="why.3.strong">Jedna osoba, nie call center.</strong> <span data-i18n="why.3.p">Dzwonisz do mnie i wiesz, z kim rozmawiasz.</span></p></div>
-        <div class="wi reveal-up" style="transition-delay:.24s"><div class="wcheck">✓</div><p><strong data-i18n="why.4.strong">Transparentne rozliczenia.</strong> <span data-i18n="why.4.p">Wiesz co, kiedy i za ile. Żadnych ukrytych kosztów.</span></p></div>
-        <div class="wi reveal-up" style="transition-delay:.32s"><div class="wcheck">✓</div><p><strong data-i18n="why.5.strong">Sprawdzona sieć fachowców.</strong> <span data-i18n="why.5.p">Hydraulik, elektryk, stolarz — reagują szybko i uczciwie wyceniają.</span></p></div>
+        <div class="wi reveal-up"><p><strong data-i18n="why.1.strong">Zero przestojów.</strong> <span data-i18n="why.1.p">Pilnuję terminów umów i zaczynam szukać nowych najemców z wyprzedzeniem, zanim poprzedni wyjdzie.</span></p></div>
+        <div class="wi reveal-up" style="transition-delay:.08s"><p><strong data-i18n="why.2.strong">Podpisuję wszystko w Twoim imieniu.</strong> <span data-i18n="why.2.p">Umowy, aneksy, protokoły — nie musisz przyjeżdżać do Warszawy.</span></p></div>
+        <div class="wi reveal-up" style="transition-delay:.16s"><p><strong data-i18n="why.3.strong">Jedna osoba, nie call center.</strong> <span data-i18n="why.3.p">Dzwonisz do mnie i wiesz, z kim rozmawiasz.</span></p></div>
+        <div class="wi reveal-up" style="transition-delay:.24s"><p><strong data-i18n="why.4.strong">Transparentne rozliczenia.</strong> <span data-i18n="why.4.p">Wiesz co, kiedy i za ile. Żadnych ukrytych kosztów.</span></p></div>
+        <div class="wi reveal-up" style="transition-delay:.32s"><p><strong data-i18n="why.5.strong">Sprawdzona sieć fachowców.</strong> <span data-i18n="why.5.p">Hydraulik, elektryk, stolarz — reagują szybko i uczciwie wyceniają.</span></p></div>
       </div>
     </div>
     <div class="steps-box reveal-up">
@@ -783,7 +776,7 @@ studencki</small></div>
 <section class="gallery-section" id="galeria">
   <div class="gallery-header">
     <h2 class="section-title reveal" data-i18n="gallery.title">Mieszkania pod opieką</h2>
-    <a href="oferty.html" target="_blank" class="btn-main reveal-up"><span data-i18n="gallery.btn">Zobacz oferty →</span></a>
+    <a href="oferty.html" target="_blank" class="btn-main reveal-up"><span data-i18n="gallery.btn">Zobacz oferty</span></a>
   </div>
   <div class="gallery-grid">
     <div class="gp tall"><img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=700&q=82" alt="pokój studencki Mokotów Warszawa" width="700" height="933" loading="lazy" decoding="async"><div class="gp-label" data-i18n="gallery.l1">Mokotów · pokój studencki</div></div>
@@ -814,7 +807,7 @@ studencki</small></div>
         <div class="sli reveal-up" style="transition-delay:.24s" data-i18n="staging.li5">Przygotowanie ogłoszenia z opisem i zdjęciami</div>
         <div class="sli reveal-up" style="transition-delay:.3s" data-i18n="staging.li6">Publikacja na wszystkich kluczowych portalach</div>
       </div>
-      <a href="#kontakt" class="btn-main"><span data-i18n="staging.cta">Zapytaj o homestaging →</span></a>
+      <a href="#kontakt" class="btn-main"><span data-i18n="staging.cta">Zapytaj o homestaging</span></a>
     </div>
   </div>
 </section>
@@ -827,7 +820,7 @@ studencki</small></div>
       <h2 class="section-title reveal" data-i18n="faq.title">Pytania, które słyszę najczęściej</h2>
       <p class="section-desc reveal" data-i18n="faq.desc">Zebrałam odpowiedzi na pytania, które zadają właściciele zanim zdecydują się powierzyć mi swoje mieszkanie.</p>
       <div style="margin-top:2.2rem" class="reveal-up">
-        <a href="#kontakt" class="btn-main"><span data-i18n="faq.cta">Masz inne pytanie? Napisz →</span></a>
+        <a href="#kontakt" class="btn-main"><span data-i18n="faq.cta">Masz inne pytanie? Napisz</span></a>
       </div>
     </div>
     <div class="faq-list">
@@ -884,15 +877,12 @@ studencki</small></div>
       <p class="section-desc reveal" data-i18n="contact.desc">Bezpłatna konsultacja — bez zobowiązań. Opowiedz mi o swoim mieszkaniu, a ja powiem Ci szczerze, co mogę zrobić i ile to kosztuje.</p>
       <div class="ccards">
         <div class="ccard reveal-up">
-          <div class="ccard-idx">📞</div>
           <div class="ccard-body"><h4 data-i18n="contact.phone">Telefon</h4><a href="tel:+48723168200">+48 723 168 200</a></div>
         </div>
         <div class="ccard reveal-up" style="transition-delay:.08s">
-          <div class="ccard-idx">✉️</div>
           <div class="ccard-body"><h4>E-mail</h4><a href="mailto:kasia@kazemmieszkania.pl">kasia@kazemmieszkania.pl</a></div>
         </div>
         <div class="ccard reveal-up" style="transition-delay:.16s">
-          <div class="ccard-idx">📍</div>
           <div class="ccard-body"><h4 data-i18n="contact.area">Obszar działania</h4><p data-i18n="contact.area.v">Warszawa i okolice</p></div>
         </div>
       </div>
@@ -956,7 +946,7 @@ studencki</small></div>
   <div class="flogo">Ka<em>Zem</em> Mieszkania</div>
   <div class="fcenter">
     <p data-i18n="footer.copy">Katarzyna Zemlik · Warszawa · © 2025</p>
-    <button id="kz-cookie-settings-btn" onclick="KZCookie.showSettings()">🍪 Zmień ustawienia cookie</button>
+    <button id="kz-cookie-settings-btn" onclick="KZCookie.showSettings()">Zmień ustawienia cookie</button>
   </div>
   <ul class="flinks">
     <li><a href="#uslugi" data-i18n="nav.services">Usługi</a></li>
@@ -966,7 +956,7 @@ studencki</small></div>
   </ul>
 </footer>
 
-<script src="i18n.js?v=2026-08-31"></script>
+<script src="i18n.js?v=2026-11-30"></script>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script>
 // ── EmailJS init ─────────────────────────────────────────────────
@@ -1190,7 +1180,7 @@ document.addEventListener('kazem:langchange', function(){
 
     emailjs.send(window._EJS.svc, window._EJS.tpl, params)
       .then(function(){
-        showMsg(window.i18n ? window.i18n.t('contact.f.success') : '✅ Wiadomość wysłana! Odezwę się w ciągu 24h.', true);
+        showMsg(window.i18n ? window.i18n.t('contact.f.success') : 'Wiadomość wysłana! Odezwę się w ciągu 24h.', true);
         form.querySelectorAll('input, select, textarea').forEach(function(el){ el.value = ''; });
         btn.textContent = window.i18n ? window.i18n.t('contact.f.send') : 'Wyślij wiadomość — odezwę się w ciągu 24h';
         btn.disabled = false;
@@ -1199,12 +1189,13 @@ document.addEventListener('kazem:langchange', function(){
         }
       }, function(err){
         console.error('EmailJS error:', err);
-        showMsg(window.i18n ? window.i18n.t('contact.f.error') : '⚠️ Coś poszło nie tak. Napisz bezpośrednio na kasia@kazemmieszkania.pl', false);
+        showMsg(window.i18n ? window.i18n.t('contact.f.error') : 'Coś poszło nie tak. Napisz bezpośrednio na kasia@kazemmieszkania.pl', false);
         btn.textContent = window.i18n ? window.i18n.t('contact.f.send') : 'Wyślij wiadomość — odezwę się w ciągu 24h';
         btn.disabled = false;
       });
   });
 })();
 </script>
+<script>(function(){var n=document.querySelector("body>nav");if(!n)return;function u(){n.classList.toggle("is-scrolled",scrollY>24)}addEventListener("scroll",u,{passive:true});u()})();</script>
 </body>
 </html>

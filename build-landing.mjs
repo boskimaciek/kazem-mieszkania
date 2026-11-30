@@ -227,6 +227,7 @@ function page({ file, title, desc, crumbTail, h1, body, graph }) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>${CSS}</style>
+<link rel="stylesheet" href="glass.css?v=2">
 <script type="application/ld+json">
 ${jsonLd({ '@context': 'https://schema.org', '@graph': graph })}
 <\/script>
@@ -243,8 +244,8 @@ ${body}
   <div class="cta">
     <h2>Porozmawiajmy o Twoim mieszkaniu</h2>
     <p>Oględziny i wycena czynszu są bezpłatne i do niczego nie zobowiązują. Odpowiadam w ciągu 24 godzin.</p>
-    <a href="tel:${PHONE_RAW}">📞 ${PHONE_TXT}</a>
-    <a href="mailto:${EMAIL}">✉ ${EMAIL}</a>
+    <a href="tel:${PHONE_RAW}">${PHONE_TXT}</a>
+    <a href="mailto:${EMAIL}">${EMAIL}</a>
   </div>
 </div>
 <footer>

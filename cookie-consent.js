@@ -132,7 +132,7 @@
     banner.setAttribute('aria-label', 'Informacja o plikach cookie');
     banner.innerHTML =
       '<div class="kz-cookie-text">' +
-        '<strong>🍪 Pliki cookie</strong> — używamy Google Analytics, ' +
+        '<strong>Pliki cookie</strong> — używamy Google Analytics, ' +
         'aby anonimowo analizować ruch na stronie i ulepszać serwis. ' +
         '<a href="#polityka-prywatnosci" onclick="document.getElementById(\'kz-cookie-banner\').classList.add(\'kz-hide\')">Polityka prywatności</a>' +
       '</div>' +

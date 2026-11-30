@@ -1,0 +1,149 @@
+/* glass.css — warstwa „Liquid Glass” dla kazemmieszkania.pl
+   Wyłączenie: usuń <link rel="stylesheet" href="glass.css"> ze strony.
+   Pokrętła do zabawy są w :root poniżej. */
+:root{
+  --g-blur:18px;                          /* siła rozmycia */
+  --g-sat:180%;                           /* nasycenie tego, co pod szkłem */
+  --g-light:rgba(255,253,249,.68);        /* jasne szkło */
+  --g-card:rgba(255,255,255,.55);         /* karty (bez rozmycia - lżejsze dla komputera) */
+  --g-dark:rgba(28,24,20,.40);            /* ciemne szkło na zdjęciach */
+  --g-radius:26px;
+  --g-edge:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.35),inset 1px 0 0 rgba(255,255,255,.5),inset -1px 0 0 rgba(255,255,255,.3);
+  --g-edge-dark:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(255,255,255,.08),inset 0 0 0 1px rgba(255,255,255,.12);
+  --g-drop:0 10px 34px rgba(60,35,20,.12),0 2px 8px rgba(60,35,20,.06);
+  --g-filter:blur(var(--g-blur)) saturate(var(--g-sat));
+}
+
+/* ── tło: miękkie plamy światła, żeby szkło miało co załamywać ── */
+html body{background:
+  radial-gradient(60vw 50vw at 8% 12%,rgba(224,141,111,.30),transparent 62%),
+  radial-gradient(55vw 45vw at 96% 38%,rgba(226,184,120,.30),transparent 62%),
+  radial-gradient(60vw 50vw at 30% 82%,rgba(168,67,44,.16),transparent 62%),
+  #F6F1E8}
+body .quickfacts-section,body .services-section,body .faq-section,body .gallery-section,body .privacy-section{background:transparent}
+body .mzk-section,body .staging-section,body .contact-section,body .about-section{background:rgba(232,220,200,.38);border-color:rgba(255,255,255,.6)}
+
+/* ── NAWIGACJA: pływająca kapsuła ── */
+body>nav{top:10px;left:12px;right:12px;border-radius:999px;border:0;background:var(--g-light);
+  -webkit-backdrop-filter:var(--g-filter);backdrop-filter:var(--g-filter);box-shadow:var(--g-edge),var(--g-drop)}
+body>nav#mainNav{height:58px;padding:0 .6rem 0 1.7rem}
+body .hero-left{padding-top:6.4rem}
+body section.hero{padding-top:0}
+body .nav-cta-lnk,body .nav-cta{border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.28)}
+html body nav .lang-switcher{gap:2px;padding:3px;margin-left:.6rem;border-radius:999px;background:rgba(255,255,255,.35);box-shadow:var(--g-edge)}
+html body nav .lang-btn{border-color:transparent}
+html body nav .lang-btn.active{background:var(--accent);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
+body .nav-mobile{background:rgba(250,247,240,.72);-webkit-backdrop-filter:blur(30px) saturate(var(--g-sat));backdrop-filter:blur(30px) saturate(var(--g-sat))}
+
+/* ── PRZYCISKI: szklane kapsuły ── */
+body .btn-main,body .sbtn,body .msend,body .login-btn,body .add-offer-btn,body .btn-s,body .ccta,body .cta a{
+  border-radius:999px;background-image:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,0) 55%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(0,0,0,.14),0 6px 18px rgba(120,45,25,.22)}
+body .btn-ghost{border-radius:999px;border:0;background:rgba(255,255,255,.09);box-shadow:var(--g-edge-dark)}
+body .fbtn,body .mdirectbtn,body .pab,body .btn-c,body .links a,body .seotext .dzielnice a,body #btnAdminLogin{
+  background-color:rgba(255,255,255,.45);border-color:transparent;box-shadow:var(--g-edge),0 2px 8px rgba(60,35,20,.08)}
+body .fbtn:hover,body .fbtn.active{background-color:rgba(23,21,18,.86);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+body .dz{border-radius:999px;border:0;background:rgba(255,255,255,.08);color:#F0C3B2;box-shadow:var(--g-edge-dark)}
+
+/* ── KARTY: półprzezroczyste tafle ── */
+body .scard,body .mzk-cta-wrap,body .cform,body .card,body .pgwrap,body .mcontact,body .seotext .card,body .rel a{
+  background:var(--g-card);border:1px solid rgba(255,255,255,.7);border-radius:var(--g-radius);box-shadow:var(--g-edge),var(--g-drop)}
+body .pgwrap{border-radius:999px}
+body .scard.featured{background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,236,225,.5))}
+body .scard:hover{border-color:#fff}
+body .scard-badge{border-radius:999px}
+body .fg input,body .fg select,body .fg textarea,body .mfg input,body .mfg textarea{background-color:rgba(255,255,255,.6);border-radius:14px}
+body .cdet,body .mchip,body .mfeat{border-radius:999px;background:rgba(255,255,255,.7);box-shadow:inset 0 0 0 1px rgba(120,95,70,.13)}
+body .qf-list{gap:.9rem}
+body .qf-list li{padding:1rem 1.2rem;border-radius:20px;background:var(--g-card);box-shadow:var(--g-edge),0 4px 16px rgba(60,35,20,.07)}
+body .qf-list li::before{display:none}
+body .ccards{gap:.7rem}
+body .ccard,body .ccard:first-child{padding:1.05rem 1.4rem;border:0;border-radius:20px;background:var(--g-card);box-shadow:var(--g-edge),0 4px 16px rgba(60,35,20,.07)}
+body .aval,body .wi,body .sli{gap:0}
+body .sli{gap:1rem}
+
+/* ── SZKŁO NA ZDJĘCIACH I KOLORZE (prawdziwe rozmycie) ── */
+body .hero-review-card,body .about-caption,body .gp-label,body .ctype,body .gcnt,body .gnav,body .mclose{
+  -webkit-backdrop-filter:var(--g-filter);backdrop-filter:var(--g-filter)}
+body .hero-review-card{left:1.4rem;right:1.4rem;bottom:1.4rem;padding:1.35rem 1.6rem 1.2rem;border-radius:var(--g-radius);background:var(--g-dark);box-shadow:var(--g-edge-dark),0 16px 40px rgba(0,0,0,.28)}
+body .av{border-radius:50%}
+body .about-caption{background:var(--g-dark);border-radius:20px;box-shadow:var(--g-edge-dark),0 10px 28px rgba(0,0,0,.25)}
+body .about-caption small{color:#fff;opacity:.85}
+body .steps-box{border-radius:var(--g-radius);background:rgba(255,255,255,.09);box-shadow:var(--g-edge-dark),0 20px 50px rgba(50,12,4,.25)}
+body .why-section{background:radial-gradient(45vw 35vw at 82% 25%,rgba(240,160,110,.55),transparent 65%),radial-gradient(40vw 35vw at 10% 90%,rgba(60,16,8,.55),transparent 65%),var(--ox)}
+body .gp{border-radius:22px}
+body .staging-photos img{border-radius:22px}
+body .gp-label{border-radius:999px;background:var(--g-light);box-shadow:var(--g-edge),0 4px 14px rgba(0,0,0,.14)}
+body .cstatus{border-radius:999px;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 2px 8px rgba(0,0,0,.18)}
+body .ctype{background:var(--g-dark);box-shadow:var(--g-edge-dark)}
+body .gcnt,body .gnav,body .mclose{background:var(--g-dark);box-shadow:var(--g-edge-dark)}
+body .cimg-ph,body .mgal-ph{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:1.3rem;color:rgba(168,67,44,.45)}
+
+/* ── OFERTY: filtry, mapa, okna ── */
+body .filtwrap{top:78px;margin:12px 12px 0;padding:.75rem 1.3rem;border:0;border-radius:999px;background:var(--g-light);
+  -webkit-backdrop-filter:var(--g-filter);backdrop-filter:var(--g-filter);box-shadow:var(--g-edge),var(--g-drop)}
+body .mapwrap{border-radius:var(--g-radius)}
+body .maplegend{border:0;border-radius:999px;background:var(--g-light);-webkit-backdrop-filter:var(--g-filter);backdrop-filter:var(--g-filter);box-shadow:var(--g-edge),var(--g-drop)}
+body .leaflet-popup-content-wrapper{border-radius:20px}
+body .modal,body .login-box,body .conf-box{border-radius:30px;background:rgba(252,249,244,.82);
+  -webkit-backdrop-filter:blur(30px) saturate(var(--g-sat));backdrop-filter:blur(30px) saturate(var(--g-sat));box-shadow:var(--g-edge),0 40px 80px rgba(0,0,0,.4)}
+body .panel-drawer{background:rgba(252,249,244,.9)}
+body .moverlay,body .login-overlay,body .panel-overlay,body .conf-overlay{background:rgba(26,22,18,.45)}
+body .toast{box-shadow:var(--g-edge-dark),var(--g-drop)}
+
+/* ── krzyżyk rysowany w CSS (zamiast znaku) ── */
+.x{display:inline-block;position:relative;width:12px;height:12px;vertical-align:middle}
+.x::before,.x::after{content:'';position:absolute;left:-1px;top:5px;width:14px;height:1.6px;border-radius:2px;background:currentColor;transform:rotate(45deg)}
+.x::after{transform:rotate(-45deg)}
+
+/* ── baner cookie: pływająca tafla w kolorach marki ── */
+html body #kz-cookie-banner{left:12px;right:12px;bottom:12px;border:0;border-radius:24px;background:rgba(28,24,20,.66);
+  -webkit-backdrop-filter:var(--g-filter);backdrop-filter:var(--g-filter);box-shadow:var(--g-edge-dark),0 18px 44px rgba(0,0,0,.28);font-family:'Instrument Sans',system-ui,sans-serif}
+html body #kz-cookie-banner.kz-hide,html body #kz-cookie-banner:not(.kz-visible){transform:translateY(calc(100% + 20px))}
+html body #kz-cookie-banner .kz-cookie-text strong{color:#E8A48C}
+html body #kz-cookie-banner button{font-family:inherit}
+html body #kz-cookie-banner .kz-btn-accept{background:#A8432C}
+
+/* ── MOBILE ── */
+@media(max-width:900px){
+  body>nav{left:8px;right:8px;top:8px}
+  body>nav#mainNav{padding:0 .9rem 0 1.1rem}
+  body>nav#mainNav .logo-nav{font-size:1.05rem}
+  body .hero-left{padding-top:6rem}
+  body section.hero{grid-template-columns:minmax(0,1fr)}
+  body .hero-left{min-width:0;padding-left:1.4rem;padding-right:1.4rem}
+  body .hstat-l{overflow-wrap:anywhere;letter-spacing:.03em}
+}
+@media(max-width:768px){
+  body>nav{padding:.6rem .8rem .6rem 1rem;gap:.4rem}
+  body>nav .logo{font-size:1.05rem}
+  body>nav .nav-back{display:none}
+  body>nav .logo{white-space:nowrap}
+  body>nav .nav-right{gap:.35rem}
+  html body nav .lang-switcher{margin-left:0}
+  body .filtwrap{position:static;margin:10px 10px 0;border-radius:24px}
+  body .modal{border-radius:26px 26px 0 0}
+}
+
+@media(max-width:480px){
+  body>nav .nav-cta{display:none}
+}
+
+/* ── dostępność i starsze przeglądarki: pełne tła zamiast szkła ── */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  :root{--g-light:rgba(252,249,244,.96);--g-dark:rgba(28,24,20,.82)}
+}
+@media (prefers-reduced-transparency:reduce){
+  :root{--g-light:#FCF9F4;--g-card:#fff;--g-dark:#28231E;--g-filter:none}
+}
+
+/* ── v2: drobne szlify ── */
+body :is(.section-title,.hero-h1,.qf-title,.scard h3,.mzk-cta-wrap h3,.ctitle,.mtitle){text-wrap:balance}
+body :is(.section-desc,.scard p,.faq-a-inner){text-wrap:pretty}
+body :is(.hstat-n,.cprice,.mprice){font-variant-numeric:tabular-nums}
+body :is(.btn-main,.btn-ghost,.sbtn,.msend,.ccta,.fbtn,.mdirectbtn,.nav-cta-lnk,.nav-cta,.lang-btn):active{transform:scale(.97)}
+body :is(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+::selection{background:rgba(168,67,44,.18)}
+html{scrollbar-color:rgba(92,86,77,.35) transparent}
+/* menu: odrobinę mocniejsze szkło po przewinięciu */
+body>nav.is-scrolled{--g-light:rgba(255,253,249,.84);box-shadow:var(--g-edge),0 12px 40px rgba(60,35,20,.16)}

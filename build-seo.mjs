@@ -181,7 +181,7 @@ function buildGridHTML(units) {
     const typeLabel = u.isRoom ? 'Pokój' : 'Mieszkanie';
     const img = u.imgs[0]
       ? `<img src="${esc(u.imgs[0])}" alt="${txt(u.title)} — ${txt(u.district)}, Warszawa" loading="lazy" width="360" height="190">`
-      : '<div class="cimg-ph">🏠</div>';
+      : '<div class="cimg-ph">KaZem</div>';
 
     let overlay;
     if (u.status === 'available') overlay = u.price ? `${u.price} zł<span style="font-size:10px;opacity:.8">/mies.</span>` : 'Wolne';
@@ -537,6 +537,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2rem;font-size:
 footer a{color:#fff}
 @media(max-width:700px){.wrap{padding:1.2rem 1.2rem 3rem}h1{font-size:1.6rem}nav{padding:.9rem 1.2rem}}
 </style>
+<link rel="stylesheet" href="../glass.css?v=2">
 <script type="application/ld+json">
 ${jsonLd({ '@context': 'https://schema.org', '@graph': graph })}
 <\/script>
@@ -571,8 +572,8 @@ ${jsonLd({ '@context': 'https://schema.org', '@graph': graph })}
   <div class="cta">
     <h2>Zapytaj o tę ofertę</h2>
     <p>Odpowiadamy w ciągu 24 godzin. Oferta prowadzona przez Katarzynę Zemlik, KaZem Mieszkania.</p>
-    <a href="tel:${PHONE_RAW}">📞 ${PHONE_TXT}</a>
-    <a href="mailto:${EMAIL}?subject=${encodeURIComponent('Zapytanie o ofertę: ' + u.title)}">✉ ${EMAIL}</a>
+    <a href="tel:${PHONE_RAW}">${PHONE_TXT}</a>
+    <a href="mailto:${EMAIL}?subject=${encodeURIComponent('Zapytanie o ofertę: ' + u.title)}">${EMAIL}</a>
   </div>
 
   ${related.length ? `<h2>Podobne oferty w dzielnicy ${txt(u.district)}</h2>
@@ -580,7 +581,7 @@ ${jsonLd({ '@context': 'https://schema.org', '@graph': graph })}
   ${other.length ? `<h2>Inne wolne pokoje w Warszawie</h2>
   <div class="rel">${other.map(r => `<a href="${esc(r.slug)}.html"><div class="rt">${txt(r.title)}</div><div class="rm">${txt(r.district)}${r.price ? ` · ${r.price} zł/mies.` : ''}</div></a>`).join('')}</div>` : ''}
 
-  <p><a href="../oferty.html">← Zobacz wszystkie oferty pokoi i mieszkań w Warszawie</a></p>
+  <p><a href="../oferty.html">Zobacz wszystkie oferty pokoi i mieszkań w Warszawie</a></p>
   <p style="font-size:.8rem">Stan oferty na ${fmtDatePL(TODAY)}.</p>
 </div>
 <footer>

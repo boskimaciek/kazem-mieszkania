@@ -15,14 +15,14 @@
     // WSPÓLNE — nawigacja, modal kontaktowy, stopka
     // ════════════════════════════════════════════════════════════════════════
 
-    'nav.offers':      { pl: 'Oferty najmu ↗',       en: 'Listings ↗',           ua: 'Оголошення ↗' },
+    'nav.offers':      { pl: 'Oferty najmu',       en: 'Listings',           ua: 'Оголошення' },
     'nav.services':    { pl: 'Usługi',                en: 'Services',             ua: 'Послуги' },
     'nav.about':       { pl: 'O mnie',                en: 'About',                ua: 'Про мене' },
     'nav.homestaging': { pl: 'Homestaging',           en: 'Home Staging',         ua: 'Хоумстейджинг' },
     'nav.contact':     { pl: 'Kontakt',               en: 'Contact',              ua: 'Контакт' },
     'nav.apartments':  { pl: 'Mieszkania',            en: 'Properties',           ua: 'Квартири' },
-    'nav.back':        { pl: '← Strona główna',       en: '← Home',               ua: '← Головна' },
-    'nav.manage':      { pl: '⚙ Zarządzaj',           en: '⚙ Manage',             ua: '⚙ Керувати' },
+    'nav.back':        { pl: 'Strona główna',       en: 'Home',               ua: 'Головна' },
+    'nav.manage':      { pl: 'Zarządzaj',           en: 'Manage',             ua: 'Керувати' },
     'nav.logout':      { pl: 'Wyloguj',               en: 'Log out',              ua: 'Вийти' },
     'nav.range':       { pl: 'Zasięg',                en: 'Coverage',             ua: 'Зона охоплення' },
 
@@ -33,7 +33,7 @@
     // ════════════════════════════════════════════════════════════════════════
 
     'gallery.title':   { pl: 'Mieszkania pod opieką',        en: 'Properties we manage',      ua: 'Нерухомість під нашою опікою' },
-    'gallery.btn':     { pl: 'Zobacz oferty →',              en: 'View listings →',             ua: 'До оголошень →' },
+    'gallery.btn':     { pl: 'Zobacz oferty',              en: 'View listings',             ua: 'До оголошень' },
     'gallery.l1':      { pl: 'Mokotów · pokój studencki',    en: 'Mokotów · student room',     ua: 'Мокотув · студентська кімната' },
     'gallery.l2':      { pl: 'Wola · mieszkanie 2-pok.',     en: 'Wola · 2-room apartment',    ua: 'Воля · 2-кімнатна квартира' },
     'gallery.l3':      { pl: 'Śródmieście · studio',         en: 'Śródmieście · studio',       ua: 'Середмістя · студія' },
@@ -57,8 +57,8 @@
     'of.f.type':    { pl: 'Typ:',        en: 'Type:',       ua: 'Тип:' },
     'of.f.status':  { pl: 'Status:',     en: 'Status:',     ua: 'Статус:' },
     'of.f.all':     { pl: 'Wszystkie',   en: 'All',         ua: 'Усі' },
-    'of.f.room':    { pl: '🛏 Pokój',    en: '🛏 Room',     ua: '🛏 Кімната' },
-    'of.f.apt':     { pl: '🏠 Mieszkanie', en: '🏠 Apartment', ua: '🏠 Квартира' },
+    'of.f.room':    { pl: 'Pokój',    en: 'Room',     ua: 'Кімната' },
+    'of.f.apt':     { pl: 'Mieszkanie', en: 'Apartment', ua: 'Квартира' },
     'of.f.av':      { pl: 'Dostępne',    en: 'Available',   ua: 'Доступні' },
     'of.f.soon':    { pl: 'Wkrótce',     en: 'Soon',        ua: 'Незабаром' },
     'of.f.taken':   { pl: 'Zajęte',      en: 'Taken',       ua: 'Зайняті' },
@@ -88,13 +88,13 @@
     'qf.li6.p':   { pl: 'telefon +48 723 168 200, e-mail kasia@kazemmieszkania.pl.', en: 'phone +48 723 168 200, email kasia@kazemmieszkania.pl.', ua: 'телефон +48 723 168 200, ел. пошта kasia@kazemmieszkania.pl.' },
 
     // Hero
-    'hero.pill':       { pl: '★ Zarządzanie najmem · Warszawa', en: '★ Rental management · Warsaw', ua: '★ Управління орендою · Варшава' },
+    'hero.pill':       { pl: 'Zarządzanie najmem · Warszawa', en: 'Rental management · Warsaw', ua: 'Управління орендою · Варшава' },
     'hero.h1.line1':   { pl: 'Twoje mieszkanie',    en: 'Your property',         ua: 'Ваша нерухомість' },
     'hero.h1.line2':   { pl: 'zarabia. Ja',         en: 'earns. I',              ua: 'працює. А я' },
     'hero.h1.em':      { pl: 'jestem na miejscu.',  en: 'handle the rest.',     ua: 'подбаю про все.' },
     'hero.sub':        { pl: 'Jestem Kasia — zajmuję się kompleksową obsługą mieszkań na wynajem w Warszawie. Podpisuję umowy, pilnuję ciągłości najmu, reaguję na usterki. Właściciel nie musi robić dosłownie nic.', en: "I'm Kasia. I take care of rental properties across Warsaw so their owners don't have to. I sign leases, keep apartments occupied, and deal with every issue that comes up — from a dripping tap to a tenant moving out. You sit back; I keep things running.", ua: 'Я Кася. Я керую орендною нерухомістю по всій Варшаві, щоб власники могли спати спокійно. Підписую договори, тримаю квартири заселеними, вирішую будь-які питання — від протікаючого крана до виїзду мешканця. Ви відпочиваєте — я працюю.' },
     'hero.kasia':      { pl: '— Katarzyna Zemlik, KaZem Mieszkania', en: '— Katarzyna Zemlik, KaZem Mieszkania', ua: '— Катажина Землік, KaZem Mieszkania' },
-    'hero.cta1':       { pl: 'Umów bezpłatną konsultację →', en: 'Get a free consultation →', ua: 'Безкоштовна консультація →' },
+    'hero.cta1':       { pl: 'Umów bezpłatną konsultację', en: 'Get a free consultation', ua: 'Безкоштовна консультація' },
     'hero.cta2':       { pl: 'Sprawdź co robię',    en: 'What I do',         ua: 'Що я роблю' },
     'hero.stat1.n':    { pl: 'Lata',                en: 'Years',                 ua: 'Роки' },
     'hero.stat1.l':    { pl: 'Doświadczenia na rynku', en: 'In the rental market', ua: 'На ринку оренди' },
@@ -116,7 +116,7 @@
     'mzk.cta.h3':  { pl: 'Szukasz mieszkania<br>lub pokoju do wynajęcia?', en: 'Looking for a room<br>or apartment in Warsaw?', ua: 'Шукаєте кімнату<br>або квартиру у Варшаві?' },
     'mzk.cta.p':   { pl: 'Wszystkie aktualne oferty — pokoje studenckie i mieszkania — znajdziesz na osobnej stronie. Tam możesz sprawdzić dostępność, ceny i umówić oglądanie.', en: 'All available listings — student rooms and full apartments — are on a dedicated page. Check what’s open, compare prices, and book a viewing.', ua: 'Усі вільні пропозиції — студентські кімнати та повноцінні квартири — зібрані на окремій сторінці. Подивіться, що доступно, порівняйте ціни та запишіться на перегляд.' },
     'mzk.cta.sub': { pl: 'Oferty aktualizowane na bieżąco · Odpowiedź w 24h', en: 'Updated in real time · Reply within 24 h', ua: 'Оновлюються в реальному часі · Відповідь протягом 24 год' },
-    'mzk.cta.btn': { pl: 'Zobacz aktualne oferty →', en: 'Browse available listings →', ua: 'Переглянути пропозиції →' },
+    'mzk.cta.btn': { pl: 'Zobacz aktualne oferty', en: 'Browse available listings', ua: 'Переглянути пропозиції' },
 
     // Services
     'svc.label':   { pl: 'Usługi',  en: 'Services', ua: 'Послуги' },
@@ -200,13 +200,13 @@
     'staging.li4':   { pl: 'Profesjonalna sesja fotograficzna', en: 'Professional photo shoot', ua: 'Професійна фотозйомка' },
     'staging.li5':   { pl: 'Przygotowanie ogłoszenia z opisem i zdjęciami', en: 'Crafting the listing with copy and images', ua: 'Створення оголошення з текстом та фото' },
     'staging.li6':   { pl: 'Publikacja na wszystkich kluczowych portalach', en: 'Publishing across all major platforms', ua: 'Публікація на всіх основних платформах' },
-    'staging.cta':   { pl: 'Zapytaj o homestaging →', en: 'Ask about staging →', ua: 'Запитати про стейджинг →' },
+    'staging.cta':   { pl: 'Zapytaj o homestaging', en: 'Ask about staging', ua: 'Запитати про стейджинг' },
 
     // FAQ
     'faq.label': { pl: 'FAQ', en: 'FAQ', ua: 'Питання та відповіді' },
     'faq.title': { pl: 'Pytania, które słyszę najczęściej', en: 'Questions I get asked the most', ua: 'Запитання, які мені ставлять найчастіше' },
     'faq.desc':  { pl: 'Zebrałam odpowiedzi na pytania, które zadają właściciele zanim zdecydują się powierzyć mi swoje mieszkanie.', en: "I've gathered answers to questions asked by owners before they decide to entrust me with their apartment.", ua: 'Я зібрала відповіді на запитання, які задають власники, перш ніж вирішити довірити мені свою квартиру.' },
-    'faq.cta':   { pl: 'Masz inne pytanie? Napisz →', en: 'Got a different question? Ask away →', ua: 'Маєте інше запитання? Пишіть →' },
+    'faq.cta':   { pl: 'Masz inne pytanie? Napisz', en: 'Got a different question? Ask away', ua: 'Маєте інше запитання? Пишіть' },
     'faq.q1':    { pl: 'Czy muszę przyjeżdżać do Warszawy przy podpisywaniu umów?', en: 'Do I have to come to Warsaw to sign paperwork?', ua: 'Чи потрібно мені приїжджати до Варшави для підписання документів?' },
     'faq.a1':    { pl: 'Nie — działam na podstawie pełnomocnictwa, więc mogę podpisywać umowy, aneksy i wszelkie dokumenty związane z najmem w Twoim imieniu. Możesz mieszkać po drugiej stronie świata.', en: "No — I act under power of attorney, so I can sign contracts, annexes and all rental-related documents on your behalf. You can live on the other side of the world.", ua: 'Ні — я діюю на підставі доручення, тому можу підписувати договори, додатки та всі документи, пов\'язані з орендою, від вашого імені. Ви можете жити на іншому кінці світу.' },
     'faq.q2':    { pl: 'Ile kosztuje zarządzanie najmem w Warszawie?', en: 'How much does rental management in Warsaw cost?', ua: 'Скільки коштує управління орендою у Варшаві?' },
@@ -249,8 +249,8 @@
     'contact.f.ph.name': { pl: 'Jan Kowalski',  en: 'John Smith',     ua: 'Іван Петренко' },
     'contact.f.ph.msg':  { pl: 'Opisz krótko swoje mieszkanie i czego potrzebujesz...', en: 'A few words about your property and what you need…', ua: 'Кілька слів про вашу квартиру та що вам потрібно…' },
     'contact.f.sending': { pl: 'Wysyłam…',      en: 'Sending…',       ua: 'Надсилаю…' },
-    'contact.f.success': { pl: '✅ Wiadomość wysłana! Odezwę się w ciągu 24h.', en: '✅ Message sent! I’ll be in touch within 24 h.', ua: '✅ Надіслано! Зв’яжуся протягом 24 год.' },
-    'contact.f.error':   { pl: '⚠️ Coś poszło nie tak. Napisz bezpośrednio na kasia@kazemmieszkania.pl', en: '⚠️ Something went wrong. Write directly to kasia@kazemmieszkania.pl', ua: '⚠️ Щось пішло не так. Напишіть безпосередньо на kasia@kazemmieszkania.pl' },
+    'contact.f.success': { pl: 'Wiadomość wysłana! Odezwę się w ciągu 24h.', en: 'Message sent! I’ll be in touch within 24 h.', ua: 'Надіслано! Зв’яжуся протягом 24 год.' },
+    'contact.f.error':   { pl: 'Coś poszło nie tak. Napisz bezpośrednio na kasia@kazemmieszkania.pl', en: 'Something went wrong. Write directly to kasia@kazemmieszkania.pl', ua: 'Щось пішло не так. Напишіть безпосередньо на kasia@kazemmieszkania.pl' },
     'contact.f.valid':   { pl: 'Proszę wypełnić imię, telefon i e-mail.', en: 'Please fill in your name, phone and email.', ua: 'Будь ласка, заповніть ім’я, телефон та email.' },
     'contact.f.email.invalid': { pl: 'Proszę podać poprawny adres e-mail.', en: 'Please enter a valid email address.', ua: 'Будь ласка, вкажіть правильну адресу e-mail.' },
 
@@ -269,8 +269,8 @@
     'off.filter.all':    { pl: 'Wszystkich', en: 'All',        ua: 'Всі' },
     'off.filter.type':   { pl: 'Typ:',       en: 'Type:',      ua: 'Тип:' },
     'off.filter.all2':   { pl: 'Wszystkie',  en: 'All',        ua: 'Всі' },
-    'off.filter.room':   { pl: '🛏 Pokój',   en: '🛏 Room',    ua: '🛏 Кімната' },
-    'off.filter.apt':    { pl: '🏠 Mieszkanie', en: '🏠 Apartment', ua: '🏠 Квартира' },
+    'off.filter.room':   { pl: 'Pokój',   en: 'Room',    ua: 'Кімната' },
+    'off.filter.apt':    { pl: 'Mieszkanie', en: 'Apartment', ua: 'Квартира' },
     'off.filter.status': { pl: 'Status:',    en: 'Status:',    ua: 'Статус:' },
     'off.filter.taken':  { pl: 'Zajęte',     en: 'Taken',      ua: 'Зайняті' },
 
@@ -279,20 +279,20 @@
     'off.map.hint2': { pl: 'Kliknij aby przejść do oferty.', en: 'Click to go to the listing.', ua: 'Натисніть, щоб перейти до оголошення.' },
 
     // Modal
-    'modal.ask':        { pl: '📞 Zapytaj o tę ofertę', en: '📞 Enquire about this listing', ua: '📞 Запитати про цю пропозицію' },
+    'modal.ask':        { pl: 'Zapytaj o tę ofertę', en: 'Enquire about this listing', ua: 'Запитати про цю пропозицію' },
     'modal.type.label': { pl: 'Czego szukasz?',          en: 'What are you looking for?',   ua: 'Що вас цікавить?' },
-    'modal.type.apt':   { pl: '🏠 Mieszkanie',           en: '🏠 Apartment',                ua: '🏠 Квартира' },
-    'modal.type.room':  { pl: '🛏 Pokój',                en: '🛏 Room',                     ua: '🛏 Кімната' },
-    'modal.type.other': { pl: '💬 Inne',                 en: '💬 Other',                    ua: '💬 Інше' },
+    'modal.type.apt':   { pl: 'Mieszkanie',           en: 'Apartment',                ua: 'Квартира' },
+    'modal.type.room':  { pl: 'Pokój',                en: 'Room',                     ua: 'Кімната' },
+    'modal.type.other': { pl: 'Inne',                 en: 'Other',                    ua: 'Інше' },
     'modal.or':         { pl: 'lub wyślij wiadomość',    en: 'or send a message',            ua: 'або надішліть повідомлення' },
     'modal.name':       { pl: 'Imię',                    en: 'Name',                        ua: 'Ім\'я' },
     'modal.phone':      { pl: 'Telefon',                 en: 'Phone',                       ua: 'Телефон' },
     'modal.email':      { pl: 'E-mail',                  en: 'E-mail',                      ua: 'E-mail' },
     'modal.msg':        { pl: 'Wiadomość',               en: 'Message',                     ua: 'Повідомлення' },
-    'modal.send':       { pl: 'Wyślij zapytanie →',      en: 'Send enquiry →',              ua: 'Надіслати запит →' },
+    'modal.send':       { pl: 'Wyślij zapytanie',      en: 'Send enquiry',              ua: 'Надіслати запит' },
     'modal.sending':    { pl: 'Wysyłam…',                en: 'Sending…',                    ua: 'Надсилаю…' },
-    'modal.success':    { pl: '✅ Wysłano! Odezwę się wkrótce.', en: '✅ Sent! I’ll be in touch shortly.', ua: '✅ Надіслано! Зв’яжуся найближчим часом.' },
-    'modal.error':      { pl: '⚠️ Błąd wysyłki. Zadzwoń: 723 168 200', en: '⚠️ Something went wrong. Call me: 723 168 200', ua: '⚠️ Щось пішло не так. Телефонуйте: 723 168 200' },
+    'modal.success':    { pl: 'Wysłano! Odezwę się wkrótce.', en: 'Sent! I’ll be in touch shortly.', ua: 'Надіслано! Зв’яжуся найближчим часом.' },
+    'modal.error':      { pl: 'Błąd wysyłki. Zadzwoń: 723 168 200', en: 'Something went wrong. Call me: 723 168 200', ua: 'Щось пішло не так. Телефонуйте: 723 168 200' },
     'modal.valid':      { pl: 'Proszę podać imię, telefon i e-mail.', en: 'Please provide name, phone and email.', ua: 'Будь ласка, вкажіть ім\'я, телефон та email.' },
     'modal.desc':       { pl: 'Opis', en: 'Description', ua: 'Опис' },
     'modal.ph.name':    { pl: 'Jan Kowalski', en: 'John Smith', ua: 'Іван Петренко' },
@@ -316,7 +316,7 @@
     'js.soon.label':  { pl: 'Wkrótce wolne', en: 'Available soon', ua: 'Незабаром вільно' },
     'js.avail.dt':    { pl: 'Dostępne od: ', en: 'Available from: ', ua: 'Вільно з: ' },
     'off.map.find':     { pl: 'Znajdź ofertę na mapie', en: 'Find listing on map', ua: 'Знайти оголошення на карті' },
-    'off.map.details':  { pl: 'Zobacz szczegóły →', en: 'View details →',   ua: 'Переглянути →' },
+    'off.map.details':  { pl: 'Zobacz szczegóły', en: 'View details',   ua: 'Переглянути' },
     'off.card.details': { pl: 'Szczegóły',           en: 'Details',          ua: 'Деталі' },
     'js.taken.until':   { pl: 'Zajęte do',           en: 'Occupied until',      ua: 'Зайнято до' },
 
@@ -391,9 +391,9 @@
     sw.className = 'lang-switcher';
     sw.setAttribute('aria-label', 'Language switcher');
     var langs = [
-      { code: 'pl', label: 'PL', flag: '🇵🇱' },
-      { code: 'en', label: 'EN', flag: '🇬🇧' },
-      { code: 'ua', label: 'UA', flag: '🇺🇦' },
+      { code: 'pl', label: 'PL' },
+      { code: 'en', label: 'EN' },
+      { code: 'ua', label: 'UA' },
     ];
     var current = getLang();
     langs.forEach(function (l) {
@@ -401,7 +401,7 @@
       btn.className = 'lang-btn' + (l.code === current ? ' active' : '');
       btn.setAttribute('data-lang', l.code);
       btn.setAttribute('title', l.label);
-      btn.innerHTML = '<span class="lang-flag">' + l.flag + '</span><span class="lang-label">' + l.label + '</span>';
+      btn.innerHTML = '<span class="lang-label">' + l.label + '</span>';
       btn.addEventListener('click', function () { setLang(l.code); });
       sw.appendChild(btn);
     });
@@ -416,9 +416,8 @@
       '.lang-btn{background:transparent;border:1px solid var(--border);border-radius:100px;padding:.28rem .6rem;cursor:pointer;font-size:.72rem;font-weight:600;letter-spacing:.04em;color:var(--muted);display:flex;align-items:center;gap:.22rem;transition:all .18s;white-space:nowrap}',
       '.lang-btn:hover{border-color:var(--accent);color:var(--accent)}',
       '.lang-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}',
-      '.lang-flag{font-size:.85rem;line-height:1}',
       '.lang-label{font-size:.7rem}',
-      '@media(max-width:768px){.lang-label{display:none}.lang-btn{padding:.28rem .45rem}}',
+      '@media(max-width:768px){.lang-btn{padding:.28rem .45rem}}',
     ].join('');
     var style = document.createElement('style');
     style.textContent = css;
